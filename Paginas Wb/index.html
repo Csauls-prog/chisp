@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Estufas Chispa — Mi Chispa en Mi Hogar</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://api.whatsapp.com/send?phone=50249734331&text=Hola!%20Me%20interesa%20una%20estufa%20Chispa" target="_blank" class="float-wa" title="Escríbenos por WhatsApp"><img src="whatsapp.png" alt="WhatsApp" class="wa-icon"/></a>
+
+<!-- TOAST -->
+<div id="toast">¡Mensaje enviado! Te contactaremos pronto.</div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#inicio" onclick="closeMobile()">Inicio</a>
+  <a href="#productos" onclick="closeMobile()">Productos</a>
+  <a href="#beneficios" onclick="closeMobile()">Beneficios</a>
+  <a href="#proceso" onclick="closeMobile()">¿Cómo funciona?</a>
+  <a href="#testimonios" onclick="closeMobile()">Testimonios</a>
+  <a href="#contacto" onclick="closeMobile()">Contacto</a>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#inicio" class="nav-logo">
+    <img src="estufas-chispa-logo.png" alt="Logo de Mi Empresa" width="150">
+  </a>
+  <ul class="nav-links">
+    <li><a href="#inicio">Inicio</a></li>
+    <li class="dropdown">
+      <a href="#productos">Productos ▾</a>
+      <div class="dropdown-menu">
+        <a href="#productos">Chispa Plancha</a>
+        <a href="#productos">Chispa Azulejo</a>
+        <a href="#productos">Chispa Mini Jumbo</a>
+        <a href="#productos">Chispa Jumbo</a>
+        <a href="#productos">Chispa C75</a>
+        <a href="#productos">Planchas a la Medida</a>
+      </div>
+    </li>
+    <li><a href="#beneficios">Beneficios</a></li>
+    <li><a href="#proceso">Cómo funciona</a></li>
+    <li><a href="#testimonios">Testimonios</a></li>
+    <li><a href="#contacto" class="nav-cta">Contáctanos</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMobile()" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section id="inicio" style="padding:0;">
+  <div id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-pattern"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🇬🇹 Fabricado en Guatemala</div>
+      <h1 class="hero-title">
+        Lo chispudo
+        <span class="highlight">te hace único</span>
+      </h1>
+      <p class="hero-subtitle">Estufas mejoradas de leña que reducen el consumo de combustible hasta un 60%, protegen la salud de tu familia y cuidan el medio ambiente.</p>
+      <div class="hero-actions">
+        <a href="#productos" class="btn-primary">Ver Productos</a>
+        <a href="#contacto" class="btn-outline">Cotizar ahora →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><span>60%</span><p>Ahorro en leña</p></div>
+        <div class="hero-stat"><span>20+</span><p>Puntos de venta</p></div>
+        <div class="hero-stat"><span>10k+</span><p>Familias beneficiadas</p></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-stack">
+        <div class="hcard hcard-back"></div>
+        <div class="hcard hcard-main bg-warm">
+          <img src="ImgAnimated-removebg-preview.png" alt="Icono de estufa" class="stove-icon"/>
+         <!-- <h3>Estufas Chispa</h3>-->
+          <p>Tecnología que transforma hogares guatemaltecos</p>
+        </div>
+        <div class="badge-floating">🌿 Eco-Certificada</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── IMPACTO ─── -->
+<section id="impacto">
+  <div style="text-align:center; max-width:600px; margin:0 auto 0;">
+    <p class="section-label">Nuestro impacto</p>
+    <h2 class="section-title light">Números que hablan<br>por sí solos</h2>
+    <p class="section-sub light">Cada estufa Chispa instalada es un paso hacia un Guatemala más limpio, saludable y sostenible.</p>
+  </div>
+  <div class="impact-grid fade-in">
+    <div class="impact-card">
+      <img src="co2.png" alt="Icono de CO₂" class="impact-icon"/>
+      <span class="impact-number" data-target="1200">0</span>
+      <p class="impact-label">Toneladas de CO₂ reducidas</p>
+    </div>
+    <div class="impact-card">
+      <img src="boxwhite.png" alt="Icono de estufa" class="impact-icon"/>
+      <span class="impact-number" data-target="10000">0</span>
+      <p class="impact-label">Estufas entregadas</p>
+    </div>
+    <div class="impact-card">
+      <img src="fmly.png" alt="Icono de personas" class="impact-icon"/>
+      <span class="impact-number" data-target="50000">0</span>
+      <p class="impact-label">Personas beneficiadas</p>
+    </div>
+    <div class="impact-card">
+      <img src="map.png" alt="Icono de mapa" class="impact-icon"/>
+      <span class="impact-number" data-target="20">0</span>
+      <p class="impact-label">Puntos de venta en Guatemala</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PRODUCTOS ─── -->
+<section id="productos">
+  <div class="productos-header">
+    <div>
+      <p class="section-label">Nuestros productos</p>
+      <h2 class="section-title">La estufa perfecta<br>para tu hogar</h2>
+    </div>
+    <a href="#contacto" class="btn-primary" style="align-self:flex-end;">Pedir cotización →</a>
+  </div>
+
+  <div class="products-grid fade-in">
+    <!-- Featured -->
+    <div class="product-card featured">
+      <div class="product-img bg-hero">
+        <img src="plac-norm.png" alt="Chispa Plancha" class="product-img-main"/>
+      </div>
+      <div class="product-body">
+        <span class="product-tag">⭐ Más Popular</span>
+        <h3 class="product-name">Chispa Plancha</h3>
+        <p class="product-desc">Nuestra estufa estrella. Plancha de metal de alta eficiencia térmica ideal para familias medianas. Diseño robusto y fácil de limpiar, perfecta para el uso diario en el hogar guatemalteco.</p>
+        <div class="product-features">
+          <span class="feat-chip">🌿 60% ahorro leña</span>
+          <span class="feat-chip">🏠 Familiar</span>
+          <span class="feat-chip">🔧 Fácil mantenimiento</span>
+          <span class="feat-chip">🌬️ Con chimenea</span>
+        </div>
+      </div>
+      <div class="product-footer">
+        <span class="product-badge">🌱 Eco-certificada</span>
+        <a href="#contacto" class="product-link">Cotizar →</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img bg-terra">
+        <img src="plac-azu.png" alt="Chispa Azulejo" class="product-img-main"/>
+      </div>
+      <div class="product-body">
+        <span class="product-tag">Artesanal</span>
+        <h3 class="product-name">Chispa Azulejo</h3>
+        <p class="product-desc">Acabado decorativo con azulejos coloridos. Funcional y hermosa, integra perfectamente en cualquier cocina.</p>
+        <div class="product-features">
+          <span class="feat-chip">🎨 Decorativa</span>
+          <span class="feat-chip">🔥 Alta eficiencia</span>
+        </div>
+      </div>
+      <div class="product-footer">
+        <span class="product-badge">🌱 Eco-certificada</span>
+        <a href="#contacto" class="product-link">Cotizar →</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img bg-green">
+       <img src="plac-minj.png" alt="Chispa Mini Jumbo" class="product-img-main"/>
+      </div>
+      <div class="product-body">
+        <span class="product-tag">Compacta</span>
+        <h3 class="product-name">Chispa Mini Jumbo</h3>
+        <p class="product-desc">Lo mejor de dos mundos: compacta pero con capacidad para cocinar grandes cantidades. Ideal para familias numerosas con espacio limitado.</p>
+        <div class="product-features">
+          <span class="feat-chip">📦 Compacta</span>
+          <span class="feat-chip">👨‍👩‍👧 Familiar</span>
+        </div>
+      </div>
+      <div class="product-footer">
+        <span class="product-badge">🌱 Eco-certificada</span>
+        <a href="#contacto" class="product-link">Cotizar →</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img bg-deep">
+        <img src="plac-jumb.png" alt="Chispa Jumbo" class="product-img-main"/>>
+      </div>
+      <div class="product-body">
+        <span class="product-tag">Alta capacidad</span>
+        <h3 class="product-name">Chispa Jumbo</h3>
+        <p class="product-desc">Para negocios y familias grandes. Máxima capacidad de cocción con la misma eficiencia de la línea Chispa.</p>
+        <div class="product-features">
+          <span class="feat-chip">🏪 Negocios</span>
+          <span class="feat-chip">💪 Gran capacidad</span>
+        </div>
+      </div>
+      <div class="product-footer">
+        <span class="product-badge">🌱 Eco-certificada</span>
+        <a href="#contacto" class="product-link">Cotizar →</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img bg-slate">
+        <img src="plac-75.png" alt="Chispa C75" class="product-img-main"/>
+      </div>
+      <div class="product-body">
+        <span class="product-tag">Técnica</span>
+        <h3 class="product-name">Chispa C75</h3>
+        <p class="product-desc">Modelo técnico especializado con especificaciones para proyectos institucionales y organizaciones de desarrollo.</p>
+        <div class="product-features">
+          <span class="feat-chip">🏛️ Institucional</span>
+          <span class="feat-chip">📋 Certificada</span>
+        </div>
+      </div>
+      <div class="product-footer">
+        <span class="product-badge">🌱 Eco-certificada</span>
+        <a href="#contacto" class="product-link">Cotizar →</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img bg-warm">
+        <img  src="plac-med.png" alt="Planchas a la Medida" class="product-img-main"/>
+      </div>
+      <div class="product-body">
+        <span class="product-tag">Personalizada</span>
+        <h3 class="product-name">Planchas a la Medida</h3>
+        <p class="product-desc">Diseñamos y fabricamos planchas con las dimensiones exactas que necesitas para tu cocina o negocio.</p>
+        <div class="product-features">
+          <span class="feat-chip">✏️ Personalizable</span>
+          <span class="feat-chip">🔩 Fabricación propia</span>
+        </div>
+      </div>
+      <div class="product-footer">
+        <span class="product-badge">🌱 Eco-certificada</span>
+        <a href="#contacto" class="product-link">Cotizar →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── BENEFICIOS ─── 
+<section id="beneficios">
+  <div class="benefits-layout">
+    <div>
+      <p class="section-label">¿Por qué Chispa?</p>
+      <h2 class="section-title light">Beneficios reales<br>para tu familia</h2>
+      <p class="section-sub light">Nuestras estufas mejoradas han sido diseñadas con tecnología probada para transformar la vida de los hogares guatemaltecos.</p>
+      <div class="benefit-list fade-in">
+        <div class="benefit-item">
+          <div class="benefit-icon">🌿</div>
+          <div><h4>Hasta 60% de ahorro en leña</h4><p>Gracias a su diseño eficiente, consumes mucha menos leña sin sacrificar el calor de cocción.</p></div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">🫁</div>
+          <div><h4>Menos humo en tu hogar</h4><p>La chimenea dirige el humo hacia afuera, protegiendo los pulmones de toda tu familia, especialmente los niños.</p></div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">🌎</div>
+          <div><h4>Cuida el medio ambiente</h4><p>Reducir el consumo de leña disminuye la deforestación y las emisiones de CO₂ en tu comunidad.</p></div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">💰</div>
+          <div><h4>Inversión que se paga sola</h4><p>El ahorro en leña a lo largo del año supera el costo de la estufa. Una inversión inteligente para tu economía familiar.</p></div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">🛡️</div>
+          <div><h4>Garantía y respaldo</h4><p>Respaldamos nuestros productos con garantía y asistencia post-venta. No estás solo después de la compra.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="benefit-visual fade-in">
+      <div class="bv-card">
+        <div class="bv-num">60%</div>
+        <div class="bv-label">Reducción promedio en consumo de leña</div>
+      </div>
+      <div class="bv-card">
+        <div class="bv-num">75%</div>
+        <div class="bv-label">Menos emisiones de CO₂</div>
+      </div>
+      <div class="bv-card">
+        <div class="bv-num">10+</div>
+        <div class="bv-label">Años de vida útil promedio</div>
+      </div>
+      <div class="bv-card">
+        <div class="bv-num">20+</div>
+        <div class="bv-label">Departamentos con presencia</div>
+      </div>
+    </div>
+  </div>
+</section>
+-->
+<!-- ─── PROCESO ─── -->
+<section id="proceso">
+  <div style="text-align:center; max-width:600px; margin:0 auto 0;">
+    <p class="section-label">Proceso simple</p>
+    <h2 class="section-title">Tu estufa en 4 pasos</h2>
+    <p class="section-sub" style="margin:1rem auto 0;">Desde que nos contactas hasta tener tu nueva estufa instalada y funcionando perfectamente.</p>
+  </div>
+  <div class="steps-track fade-in">
+    <div class="step">
+      <div class="step-num">1</div>
+      <h4>Contáctanos</h4>
+      <p>Escríbenos por WhatsApp o llama al PBX. Cuéntanos tus necesidades y tamaño de familia.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <h4>Elige tu modelo</h4>
+      <p>Te ayudamos a elegir la estufa ideal según tu espacio, presupuesto y hábitos de cocina.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <h4>Compra y entrega</h4>
+      <p>Adquiérela en uno de nuestros 20+ puntos de venta o coordinamos la entrega a tu domicilio.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <h4>Instalación lista</h4>
+      <p>Tu estufa Chispa queda instalada y funcional. ¡Empieza a ahorrar desde el primer día!</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TESTIMONIOS ─── -->
+<section id="testimonios">
+  <div style="text-align:center; max-width:560px; margin:0 auto 0;">
+    <p class="section-label">Testimonios</p>
+    <h2 class="section-title">Lo que dicen<br>nuestras familias</h2>
+  </div>
+  <div class="testimonios-grid fade-in">
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">Desde que tengo la estufa Chispa Plancha, gasto la mitad de leña. Antes compraba 2 cargas al mes, ahora con una me alcanza. Muy contenta con la calidad.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">M</div>
+        <div class="testi-info"><strong>María López</strong><span>Chimaltenango, Guatemala</span></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">El humo ya no entra a mi cocina. Mis hijos ya no se enferman como antes. La chimenea hace toda la diferencia. La recomiendo a toda mi familia.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">A</div>
+        <div class="testi-info"><strong>Ana Tahay</strong><span>Sololá, Guatemala</span></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">Compré la Chispa Jumbo para mi comedor. Cociné para muchas personas y la estufa aguantó todo. El servicio de Estufas Chispa es excelente.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">J</div>
+        <div class="testi-info"><strong>José Ajú</strong><span>Quetzaltenango, Guatemala</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONTACTO ─── -->
+<section id="contacto">
+  <div class="contact-layout">
+    <div>
+      <p class="section-label">Contáctanos</p>
+      <h2 class="section-title light">Estamos aquí<br>para ayudarte</h2>
+      <p class="section-sub light">Cuéntanos qué necesitas. Te orientamos para elegir la estufa perfecta y te damos la mejor cotización.</p>
+
+      <div class="contact-info">
+        <div class="contact-item">
+          <span class="contact-icon">📞</span>
+          <div><strong>Teléfono / PBX</strong><span>7792-5175</span></div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">💬</span>
+          <div><strong>WhatsApp</strong><a href="https://api.whatsapp.com/send?phone=50249734331" target="_blank">+502 4973-4331</a></div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">✉️</span>
+          <div><strong>Correo electrónico</strong><a href="mailto:info@estufaschispa.com">info@estufaschispa.com</a></div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📍</span>
+          <div><strong>Cobertura</strong><span>Toda Guatemala — más de 20 puntos de venta</span></div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">🌐</span>
+          <div><strong>Redes Sociales</strong><a href="https://facebook.com/estufaschispa" target="_blank">Facebook</a> · <a href="https://instagram.com/estufas_chispa" target="_blank">Instagram</a></div>
+        </div>
+      </div>
+
+      <a href="https://api.whatsapp.com/send?phone=50249734331&text=Hola!%20Me%20interesa%20una%20estufa%20Chispa" target="_blank" class="whatsapp-bar">
+         Escríbenos por WhatsApp ahora
+      </a>
+    </div>
+
+    <div class="contact-form">
+      <h3>Solicita tu cotización</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Nombre</label>
+          <input type="text" id="fname" placeholder="Tu nombre"/>
+        </div>
+        <div class="form-group">
+          <label>Apellido</label>
+          <input type="text" id="lname" placeholder="Tu apellido"/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Teléfono / WhatsApp</label>
+        <input type="tel" id="phone" placeholder="+502 0000-0000"/>
+      </div>
+      <div class="form-group">
+        <label>Departamento</label>
+        <select id="depto">
+          <option value="">Selecciona tu departamento</option>
+          <option>Guatemala</option><option>Sacatepéquez</option><option>Chimaltenango</option>
+          <option>Escuintla</option><option>Quetzaltenango</option><option>Huehuetenango</option>
+          <option>Alta Verapaz</option><option>Baja Verapaz</option><option>Sololá</option>
+          <option>Totonicapán</option><option>Quiché</option><option>Retalhuleu</option>
+          <option>San Marcos</option><option>Jalapa</option><option>Jutiapa</option>
+          <option>Santa Rosa</option><option>Suchitepéquez</option><option>El Progreso</option>
+          <option>Zacapa</option><option>Chiquimula</option><option>Izabal</option><option>Petén</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Producto de interés</label>
+        <select id="producto">
+          <option value="">¿Qué estufa te interesa?</option>
+          <option>Chispa Plancha</option>
+          <option>Chispa Azulejo</option>
+          <option>Chispa Mini Jumbo</option>
+          <option>Chispa Jumbo</option>
+          <option>Chispa C75</option>
+          <option>Plancha a la Medida</option>
+          <option>No sé, necesito orientación</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Mensaje</label>
+        <textarea id="mensaje" placeholder="Cuéntanos más sobre lo que necesitas…"></textarea>
+      </div>
+      <button class="btn-submit" onclick="submitForm()">Enviar cotización 🔥</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      
+      <h3>Estufas Chispa</h3>
+      <p>Fabricante guatemalteco de estufas mejoradas de leña. Mejorando la calidad de vida de familias en todo Guatemala desde hace más de una década.</p>
+      <div class="social-links">
+        <a href="https://facebook.com/estufaschispa" target="_blank" class="social-link">f</a>
+        <a href="https://instagram.com/estufas_chispa" target="_blank" class="social-link">📷</a>
+        <a href="https://api.whatsapp.com/send?phone=50249734331" target="_blank" class="social-link">💬</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Productos</h4>
+      <ul>
+        <li><a href="#productos">Chispa Plancha</a></li>
+        <li><a href="#productos">Chispa Azulejo</a></li>
+        <li><a href="#productos">Chispa Mini Jumbo</a></li>
+        <li><a href="#productos">Chispa Jumbo</a></li>
+        <li><a href="#productos">Chispa C75</a></li>
+        <li><a href="#productos">Planchas a la Medida</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#proceso">Cómo funciona</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#contacto">Dónde comprar</a></li>
+        <li><a href="#contacto">Garantías</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="tel:77925175">PBX: 7792-5175</a></li>
+        <li><a href="https://api.whatsapp.com/send?phone=50249734331" target="_blank">WhatsApp</a></li>
+        <li><a href="mailto:info@estufaschispa.com">Correo</a></li>
+        <li><a href="#">Carbon Credits</a></li>
+        <li><a href="#">Galería</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Estufas Chispa — Mi Chispa en Mi Hogar. Todos los derechos reservados.</span>
+    <span>Hecho por Solvify</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
